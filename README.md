@@ -1,2 +1,2 @@
-# emotiguide-Ai-mood-and-career-companion
+#EmotiGuide_AI_Project (1)
 college project
